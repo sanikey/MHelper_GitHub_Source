@@ -1,0 +1,5 @@
+﻿APP_NAME = "MHelper"
+APP_FULL_NAME = "Macros Helper"
+APP_VERSION = "1.0.0"
+DEVELOPER_TAG = "@sanikey"
+GITHUB_URL = "https://github.com/sanikey"
